@@ -1,1 +1,1 @@
-Welcome to the elegant-orm wiki!
+[Changelogs](Change-Log)
