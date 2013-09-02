@@ -1,1 +1,1 @@
-[Changelogs](Change-Log)
+[Changelogs](./Change-Log)
